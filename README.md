@@ -41,3 +41,7 @@ The objective of this project is to develop practical Tableau skills and transfo
 
 Aspiring Data Analyst
 
+## Dashboard Preview
+
+![Tableau Superstore Dashboard](Screenshot%202026-12-31%20at%2012.36.09.png)
+
